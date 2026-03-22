@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta http-equiv="X-UA-Compatible" content="ie=edge">
+   <title>navbar 1</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <nav>
+      <ul class="sidebar">
+         <li><a href="#" onclick=hiddenNavbar()><svg xmlns="http://www.w3.org/2000/svg" height="28" viewBox="0 96 960 960" width="28"><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+         <li><a href="#">Blog</a></li>
+         <li><a href="#">Products</a></li>
+         <li><a href="#">About</a></li>
+         <li><a href="#">Forum</a></li>
+         <li><a href="#">Login</a></li>
+      </ul>      
+      <ul>
+         <li><a href="#">ATOMIC</a></li>
+         <li class="hiddenOnMobile"><a href="#">Blog</a></li>
+         <li class="hiddenOnMobile"><a href="#">Products</a></li>
+         <li class="hiddenOnMobile"><a href="#">About</a></li>
+         <li class="hiddenOnMobile"><a href="#">Forum</a></li>
+         <li class="hiddenOnMobile"><a href="#">Login</a></li>
+         <li><a href="#" onclick=showNavbar()><svg xmlns="http://www.w3.org/2000/svg" height="42" viewBox="0 96 960 960" width="28"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a></li>
+      </ul>      
+   </nav>
+   <script>
+      function showNavbar() {
+         const sideBar = document.querySelector('.sidebar')
+         sideBar.style.display = "flex"
+      }
+      function hiddenNavbar() {
+         const sideBar = document.querySelector('.sidebar')
+         sideBar.style.display = "none"
+      }
+   </script>
+</body>
+</html>

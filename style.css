@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+   min-height: 100vh;
+   font-family: Comic Sans MS;
+   background-image: url('/laptop.jpg');
+   background-repeat: no-repeat;
+   background-size: cover;   
+}
+
+nav {
+   position: sticky;
+   background-color: white;
+   box-shadow: 3px 3px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+   width: 100%;
+   display: flex;
+   list-style: none;
+   justify-content: flex-end;
+   align-items: center;
+}
+
+nav ul li {
+   height: 50px;
+}
+
+nav ul li a {
+   text-decoration: none;
+   height: 100%;
+   padding: 0 30px;
+   display: flex;
+   align-items: center;
+   justify-items: center;
+   color: #333;
+}
+
+nav ul li a:hover {
+   background-color: #f0f0f0;
+}
+
+nav ul li:first-child {
+   margin-right: auto;
+   font-weight: bolder;
+   font-size: 1.2em;
+}
+nav ul li:last-child {
+   display: none;
+}
+
+
+nav .sidebar {
+   position: fixed;
+   top: 0;
+   right: 0;
+   width: 250px;
+   height: 100vh;
+   box-shadow: -10px 0 10px rgba(0,0,0,0.1);
+   background-color: rgba(255,255,255,0.081);
+   backdrop-filter: blur(30px);
+   z-index: 999;
+   display: none;
+   justify-content: flex-start;
+   align-items: flex-start;
+   flex-direction: column;
+}
+
+nav .sidebar li {
+   width: 100%;
+}
+
+nav .sidebar li a {
+   width: 100%;
+}
+
+@media(max-width: 800px) {
+   .hiddenOnMobile {
+      display: none;
+   }
+   nav ul li:last-child {
+      display: block;
+   }
+}
+@media(max-width: 400px) {
+   nav .sidebar {
+      width: 100%;
+   }
+}
+
